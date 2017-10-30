@@ -2,7 +2,11 @@
 
 Organization Name: `ArgentVGL`
 
-## links
+## Active use links
+
+* [AdMob管理画面](https://apps.admob.com/v2/home)
+
+## docs links
 
 * [アプリ開発アイディアブレスト](https://docs.google.com/document/d/1NXaJVSNesZKB4vNAyId6ya947TT4puUQARDVCQcfEvc/edit)
 * [アイディアまとめ](https://docs.google.com/spreadsheets/d/1fUWUX125blhXEUgwXL2oFLhyC57WsARrnJjenItkj_U/edit#gid=0)
