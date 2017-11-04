@@ -4,6 +4,7 @@ Organization Name: `ArgentVGL`
 
 ## Active use links
 
+* [DB構造](https://github.com/nkws/summary/wiki/DB-Structure)
 * [AdMob管理画面](https://apps.admob.com/v2/home)
 
 ## docs links
