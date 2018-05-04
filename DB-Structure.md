@@ -142,7 +142,7 @@ so, rule base Firestore architecure <br>
       },
       admin: "nk5",
       category: 0,
-      choices: {
+      sum: {
         honda: 12,
         kawasaki: 20,
         suzuki: 7,
@@ -174,7 +174,7 @@ so, rule base Firestore architecure <br>
 |                 | honda       | ユーザが投票した時の情報を保持 |
 | admin               | string      | ランキングを作成したユーザ名 |
 | category            | number      | ランキングのカテゴリ |
-| choices             | object      | ランキングの対象 |
+| sum             | object      | ランキングの対象 |
 |                     | honda: 12   | ランキングの対象名：投票数 |
 | deadline            | date        | ランキングの締め切り日 |
 | icon                | binary      | ランキングのアイコン |
