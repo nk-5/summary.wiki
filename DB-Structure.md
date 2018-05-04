@@ -124,10 +124,20 @@ so, rule base Firestore architecure <br>
    bike maker rank: {
       users: {
         nk5: {
-          state: 1
+          state: 1,
+          result: {
+            honda: 2,
+            kawasaki: 1,
+            suzuki: 3,
+          }
         }
         hkrtkd: {
-          state: 0
+          state: 0,
+          result: {
+            honda: 1,
+            kawasaki: 2,
+            suzuki: 3,
+          }
         }
       },
       admin: "nk5",
@@ -160,6 +170,8 @@ so, rule base Firestore architecure <br>
 |                     | 0           | ランキング招待中 |
 |                     | 1           | 参加済み |
 |                     | 2           | 招待を破棄 |
+| result         | object      | ランキングの投票結果 |
+|                 | honda       | ユーザが投票した時の情報を保持 |
 | admin               | string      | ランキングを作成したユーザ名 |
 | category            | number      | ランキングのカテゴリ |
 | choices             | object      | ランキングの対象 |
@@ -227,37 +239,3 @@ so, rule base Firestore architecure <br>
 | users           | collection  | コメントしたユーザ |
 | nk5             | document id | コメントしたユーザ名 (user_name) |
 | comment         | string      | ランキングに対するコメント |
-
-## counts
-
-```
-{
-  counts: {
-    ranks: {
-      bike maker rank: {
-        users: {
-          nk5: {
-            answer: {
-              honda: 2,
-              kawasaki: 1,
-              suzuki: 3,
-            }
-          }
-        }
-      },
-      car maker rank: { ...
-    },
-  }
-}
-```
-
-| column | type | detail |
-|:----:|:--------------------------:|:---------:|
-| counts          | collection  | ランキングのユーザ別投票結果情報を保持 |
-| ranks           | collection  | ランキングを保持 |
-| bike maker rank | document id | 対象のランキング名 |
-| users           | collection  | 投票したユーザ |
-| nk5             | document id | 投票したユーザ名 (user_name) |
-| answer          | object      | ランキングの投票結果 |
-|                 | honda       | ユーザが投票した時の情報を保持 |
-
