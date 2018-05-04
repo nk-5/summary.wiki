@@ -14,6 +14,10 @@ so, rule base Firestore architecure <br>
         bike maker rank,
         car maker rank,
       },
+      users: {
+        nk5,
+        hkrtkd
+      },
     }
   }
 }
@@ -23,8 +27,10 @@ so, rule base Firestore architecure <br>
 |:----:|:--------------------------:|:---------:|
 | rooms           | collection  | ルームの情報を保持 |
 | 0               | document id | ルーム名はランダムな文字列か追加時にインクリメントさせる |
-| ranks       | collection  | ルームに紐づく一時的なランキングを保持 |
-| bike maker rank | document id | ルームに紐づくランキング名 (rank_name) |
+| ranks       | collection  | ルームに紐づくランキング一覧 |
+| bike maker rank | document id | ルームに紐づくランキング名 (/ranks/rank) |
+| ranks       | collection  | ルームに紐づくユーザ一覧 |
+| bike maker rank | document id | ルームに紐づくユーザ名 (/users/user) |
 
 ## users
 
