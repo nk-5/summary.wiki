@@ -75,7 +75,7 @@ so, rule base Firestore architecure <br>
 | bike maker rank | document id | ユーザに紐づくランキング名 (rank_name) |
 | age             | number      | ユーザの年齢 |
 | email           | string      | ユーザのメールアドレス |
-| icon            | binary      | ユーザのアイコン |
+| icon            | binary      | ユーザのアイコン（Cloud Storageのreference） |
 | password        | string      | ユーザのパスワード |
 | gender             | number      | ユーザの性別（ 0: 男性, 1: 女性 |
 
