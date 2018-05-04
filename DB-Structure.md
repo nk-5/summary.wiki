@@ -202,6 +202,8 @@ so, rule base Firestore architecure <br>
 
 ## tags
 
+※ 不必要かもなので、一旦スルー。
+
 ```
 {
   tags: {
