@@ -218,6 +218,8 @@ so, rule base Firestore architecure <br>
 
 ## comments
 
+コメントに関してはranksの中でも良さそう
+
 ```
 {
   comments: {
