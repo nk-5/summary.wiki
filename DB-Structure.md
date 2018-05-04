@@ -32,6 +32,9 @@ so, rule base Firestore architecure <br>
 {
   users: {
     nk5: {
+      rooms: {
+        room1: {}
+      },
       organizations: {
         ArgentVGL: {
           groups: {
@@ -56,6 +59,8 @@ so, rule base Firestore architecure <br>
 |:----:|:--------------------------:|:---------:|
 | users           | collection  | ユーザの情報を保持 |
 | nk5             | document id | ユーザ名（user_name） |
+| rooms           | collection  | 一時的なユーザに紐づくルームを保持 |
+| room1           | document id | 一時的なユーザに紐づくルームid |
 | organizations   | collection  | ユーザに紐づく組織を保持 |
 | ArgentVGL       | document id | ユーザに紐づく組織名 (organization_name) |
 | groups          | collection  | ユーザが所属する組織に紐づくグループを保持 |
@@ -68,27 +73,6 @@ so, rule base Firestore architecure <br>
 | password        | string      | ユーザのパスワード |
 | gender             | number      | ユーザの性別（ 0: 男性, 1: 女性 |
 
-
-## tmp_users
-
-```
-{
-  tmp_users: {
-    nk5: {
-      rooms: {
-        room1: {}
-      },
-    }
-  }
-}
-```
-
-| column | type | detail |
-|:----:|:--------------------------:|:---------:|
-| tmp_users       | collection  | 一時的なユーザの情報を保持 |
-| nk5             | document id | 一時的なユーザ名（user_name） |
-| rooms           | collection  | 一時的なユーザに紐づくルームを保持 |
-| room1           | document id | 一時的なユーザに紐づくルームid |
 
 ## organizations
 
