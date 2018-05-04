@@ -150,7 +150,7 @@ so, rule base Firestore architecure <br>
       deadline: "2017-10-01 12:00:00",
       icon: binary,
       permission: 0,
-      require_users_count: 5,
+      minimum_requirement: 5,
       result_scope: true,
       scope: false,
       state: 0,
@@ -177,13 +177,13 @@ so, rule base Firestore architecure <br>
 | sum             | object      | ランキングの対象 |
 |                     | honda: 12   | ランキングの対象名：投票数 |
 | deadline            | date        | ランキングの締め切り日 |
-| icon                | binary      | ランキングのアイコン |
+| icon                | binary      | ランキングのアイコン　（Cloud Storage reference path） |
 | permission          | number      | ランキングの権限 |
 |                     | 0           | 全て可能 |
 |                     | 1           | 閲覧のみ |
 |                     | 2           | 編集可 |
 |                     | 3           | 削除可 |
-| require_users_count | number      | publicのランキングにおいて必要人数|
+| minimum_requirement | number      | publicのランキングにおいて必要人数|
 | result_scope        | bool        | ランキング結果の公開範囲（true: 公開, false: 非公開 |
 | scope               | bool        | ランキングの公開範囲（true: 公開, false: 非公開 |
 | state               | number      | ランキングの状態値 |
