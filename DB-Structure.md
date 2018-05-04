@@ -29,8 +29,8 @@ so, rule base Firestore architecure <br>
 | 0               | document id | ルーム名はランダムな文字列か追加時にインクリメントさせる |
 | ranks       | collection  | ルームに紐づくランキング一覧 |
 | bike maker rank | document id | ルームに紐づくランキング名 (/ranks/rank) |
-| ranks       | collection  | ルームに紐づくユーザ一覧 |
-| bike maker rank | document id | ルームに紐づくユーザ名 (/users/user) |
+| users       | collection  | ルームに紐づくユーザ一覧 |
+| nk5 | document id | ルームに紐づくユーザ名 (/users/user) |
 
 ## users
 
