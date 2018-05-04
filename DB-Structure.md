@@ -154,7 +154,11 @@ so, rule base Firestore architecure <br>
       result_scope: true,
       scope: false,
       state: 0,
-      type: 0
+      type: 0,
+      comments: {
+        nk5: "hoge hoge",
+        hkrtkd: "fuga fufa"
+      }
     }
   }
 }
@@ -192,6 +196,8 @@ so, rule base Firestore architecure <br>
 |                     | 2           | 終了 |
 |                     | 3           | なんかもう一ついる気がするけど忘れた |
 | type                | number      | ランキングの種類（0: 投票形式, 1: ランキング形式 |
+| comments            | object      | ランキングに対するコメント |
+|                     | nk5: string | コメントしたユーザ名（usersのdocument id）: コメント |
 
 
 ## tags
@@ -215,29 +221,3 @@ so, rule base Firestore architecure <br>
 | tags            | collection  | タグの情報を保持 |
 | bike            | document id | タグ名 (tag_name) |
 | bike maker rank | string      | ランキング名 (rank_name) |
-
-## comments
-
-コメントに関してはranksの中でも良さそう
-
-```
-{
-  comments: {
-    bike maker rank: {
-      users: {
-        nk5: {
-          comment: "hoge hoge"
-        }
-      }
-    },
-  }
-}
-```
-
-| column | type | detail |
-|:----:|:--------------------------:|:---------:|
-| comments        | collection  | タグの情報を保持 |
-| bike maker rank | document id | コメントがあるランキング名 |
-| users           | collection  | コメントしたユーザ |
-| nk5             | document id | コメントしたユーザ名 (user_name) |
-| comment         | string      | ランキングに対するコメント |
