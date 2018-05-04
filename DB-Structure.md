@@ -46,7 +46,7 @@ so, rule base Firestore architecure <br>
       email: "test@gmail.com",
       icon: binary,
       password: "xxxxxxxx",
-      sex: 0,
+      gender: 0,
     }
   }
 }
@@ -66,7 +66,7 @@ so, rule base Firestore architecure <br>
 | email           | string      | ユーザのメールアドレス |
 | icon            | binary      | ユーザのアイコン |
 | password        | string      | ユーザのパスワード |
-| sex             | number      | ユーザの性別（ 0: 男性, 1: 女性 |
+| gender             | number      | ユーザの性別（ 0: 男性, 1: 女性 |
 
 
 ## tmp_users
