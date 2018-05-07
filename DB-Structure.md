@@ -142,10 +142,22 @@ so, rule base Firestore architecure <br>
       },
       admin: "nk5",
       category: 0,
-      sum: {
-        honda: 12,
-        kawasaki: 20,
-        suzuki: 7,
+      items: {
+        0: {
+          name: honda,
+          counts: 12,
+          icon: image/path (storage path)
+        }
+        1: {
+          name: suzuki,
+          counts: 7,
+          icon: image/path (storage path)
+        },
+        2: {
+          name: kawasaki,
+          counts: 20,
+          icon: image/path (storage path)
+        },
       }
       deadline: "2017-10-01 12:00:00",
       icon: binary,
@@ -178,8 +190,11 @@ so, rule base Firestore architecure <br>
 |                 | honda       | ユーザが投票した時の情報を保持 |
 | admin               | string      | ランキングを作成したユーザ名 |
 | category            | number      | ランキングのカテゴリ |
-| sum             | object      | ランキングの対象 |
-|                     | honda: 12   | ランキングの対象名：投票数 |
+| items             | collection      | ランキングの対象 |
+| item0             | document id      | ランキングの項目 |
+|                     | name   | ランキングの項目名 |
+|                     | count   | ランキングの投票数 |
+|                     | icon   | ランキングのイメージ |
 | deadline            | date        | ランキングの締め切り日 |
 | icon                | binary      | ランキングのアイコン　（Cloud Storage reference path） |
 | permission          | number      | ランキングの権限 |
