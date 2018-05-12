@@ -11,8 +11,18 @@ so, rule base Firestore architecure <br>
   rooms: {
     0: {
       ranks: {
-        bike maker rank,
-        car maker rank,
+        bike maker rank {
+          state: 0,
+          items: {
+            name: honda,
+            name: kawasaki,
+            name: suzuki
+          },
+        car maker rank {
+          state: 1,
+          items: {
+            ...
+          },
       },
       users: {
         nk5: {
@@ -33,6 +43,12 @@ so, rule base Firestore architecure <br>
 | 0               | document id | ルーム名はランダムな文字列か追加時にインクリメントさせる |
 | ranks       | collection  | ルームに紐づくランキング一覧 |
 | bike maker rank | document id | ルームに紐づくランキング名 (/ranks/rank) |
+| state               | number      | ランキングの状態値 |
+|                     | 0           | 準備中 |
+|                     | 1           | 開催中 |
+|                     | 2           | 終了 |
+| items               | collection    | ランキングの対象項目 |
+| name　　　　　　　　　　　　　　　　　　　　　　　　　　　　　  | string        | ランキングの項目名
 | users       | collection  | ルームに紐づくユーザ一覧 |
 | nk5 | document id | ルームに紐づくユーザ名 (/users/user) |
 | state               | number      | ルームに対するユーザの状態値 |
