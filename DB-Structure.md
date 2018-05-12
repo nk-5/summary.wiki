@@ -15,8 +15,12 @@ so, rule base Firestore architecure <br>
         car maker rank,
       },
       users: {
-        nk5,
-        hkrtkd
+        nk5: {
+          state: 0
+        },
+        hkrtkd: {
+          state: 1
+        }
       },
     }
   }
@@ -31,7 +35,10 @@ so, rule base Firestore architecure <br>
 | bike maker rank | document id | ルームに紐づくランキング名 (/ranks/rank) |
 | users       | collection  | ルームに紐づくユーザ一覧 |
 | nk5 | document id | ルームに紐づくユーザ名 (/users/user) |
-
+| state               | number      | ルームに対するユーザの状態値 |
+|                     | 0           | ルーム招待中 |
+|                     | 1           | 参加済み |
+|                     | 2           | 招待を破棄 |
 ## users
 
 ```
