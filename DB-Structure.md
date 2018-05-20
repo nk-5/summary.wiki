@@ -14,9 +14,18 @@ so, rule base Firestore architecure <br>
         bike maker rank {
           state: 0,
           items: {
-            name: honda,
-            name: kawasaki,
-            name: suzuki
+            0: {
+              name: honda,
+              icon: image path (storage reference)
+            },
+            1: {
+              name: kawasaki,
+              icon: image path (storage reference)
+            },
+            2: {
+              name: suzuki
+              icon: image path (storage reference)
+            }
           },
         car maker rank {
           state: 1,
@@ -49,6 +58,7 @@ so, rule base Firestore architecure <br>
 |                     | 2           | 終了 |
 | items               | collection    | ランキングの対象項目 |
 | name　　　　　　　　　　　　　　　　　　　　　　　　　　　　　  | string        | ランキングの項目名
+| icon                | string      | ランキングのアイコン　（Cloud Storage reference path） |
 | users       | collection  | ルームに紐づくユーザ一覧 |
 | nk5 | document id | ルームに紐づくユーザ名 (/users/user) |
 | state               | number      | ルームに対するユーザの状態値 |
